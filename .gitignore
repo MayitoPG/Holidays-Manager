@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+env/
+
+# Compilaciones (por si haces build del ejecutable)
+build/
+dist/
+*.spec
+
+# Archivos temporales y cachés
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Configuración local
+.vscode/
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db
+
+# Logs (si los generas)
+*.log
